@@ -1,12 +1,9 @@
 build
+managed_components
+dependencies.lock
 sdkconfig.old
 sdkconfig
+.clangd
 *.pyc 
 sdk
 ipch/
-debug.log
-.vscode/*
-!.vscode/c_cpp_properties.json
-!.vscode/launch.json
-!.vscode/settings.json
-!.vscode/tasks.json

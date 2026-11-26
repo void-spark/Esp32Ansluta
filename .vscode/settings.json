@@ -5,5 +5,15 @@
         "board/esp32c3-builtin.cfg"
     ],
     "idf.flashType": "UART",
-    "idf.svdFilePath": "${workspaceFolder}/esp32c3.svd"
+    "idf.svdFilePath": "${workspaceFolder}/esp32c3.svd",
+    "idf.currentSetup": "/opt/esp/idf",
+    "idf.customExtraVars": {
+        "IDF_TARGET": "esp32c3"
+    },
+    "clangd.path": "/opt/esp/tools/esp-clangd/esp-22.1.4_20260825/esp-clangd/bin/clangd",
+    "clangd.arguments": [
+      "--background-index",
+      "--query-driver=**",
+      "--compile-commands-dir=/home/cranphin/esp32/containerized/cc2500/build"
+    ]
 }
